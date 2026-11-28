@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -19,8 +19,8 @@
    "since": "2026-11-17"
   },
   "clubmed-ski/tignes-val-claret/easter-2/2027-04-04": {
-   "price": 9262,
-   "since": "2026-11-26"
+   "price": 8362,
+   "since": "2026-11-28"
   },
   "clubmed-ski/val-thorens/christmas/2026-12-20": {
    "price": 9950,
@@ -47,8 +47,8 @@
    "since": "2026-11-04"
   },
   "clubmed-ski/val-disere/february-half-term/2027-02-14": {
-   "price": 23572,
-   "since": "2026-11-26"
+   "price": 20046,
+   "since": "2026-11-28"
   },
   "clubmed-ski/val-disere/easter-1/2027-03-28": {
    "price": 11456,
@@ -75,8 +75,8 @@
    "since": "2026-11-18"
   },
   "clubmed-ski/les-arcs/easter-2/2027-04-04": {
-   "price": 7088,
-   "since": "2026-11-27"
+   "price": 7794,
+   "since": "2026-11-28"
   },
   "clubmed-ski/la-plagne-2100/christmas/2026-12-20": {
    "price": 9172,
@@ -901,6 +901,10 @@
   "clubmed-ski/serre-chevalier/new-year/2026-12-26": {
    "price": 12962,
    "since": "2026-11-18"
+  },
+  "clubmed-sun/punta-cana/easter-1/2027-03-28": {
+   "price": 5994,
+   "since": "2026-11-28"
   }
  },
  "lastAlert": {},

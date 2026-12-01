@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -27,8 +27,8 @@
    "since": "2026-11-26"
   },
   "clubmed-ski/val-thorens/new-year/2026-12-27": {
-   "price": 12732,
-   "since": "2026-10-01"
+   "price": 11990,
+   "since": "2026-11-30"
   },
   "clubmed-ski/val-thorens/february-half-term/2027-02-14": {
    "price": 10540,
@@ -47,8 +47,8 @@
    "since": "2026-11-04"
   },
   "clubmed-ski/val-disere/february-half-term/2027-02-14": {
-   "price": 20046,
-   "since": "2026-11-28"
+   "price": 23572,
+   "since": "2026-11-30"
   },
   "clubmed-ski/val-disere/easter-1/2027-03-28": {
    "price": 11456,
@@ -63,8 +63,8 @@
    "since": "2026-11-17"
   },
   "clubmed-ski/les-arcs/new-year/2026-12-27": {
-   "price": 19280,
-   "since": "2026-11-04"
+   "price": 17560,
+   "since": "2026-11-30"
   },
   "clubmed-ski/les-arcs/february-half-term/2027-02-14": {
    "price": 11600,
@@ -163,8 +163,8 @@
    "since": "2026-11-20"
   },
   "clubmed-ski/valmorel/new-year/2026-12-27": {
-   "price": 10422,
-   "since": "2026-11-16"
+   "price": 9426,
+   "since": "2026-11-30"
   },
   "clubmed-ski/valmorel/february-half-term/2027-02-14": {
    "price": 10640,
@@ -303,8 +303,8 @@
    "since": "2026-11-03"
   },
   "clubmed-ski/val-disere/christmas/2026-12-20": {
-   "price": 18222,
-   "since": "2026-11-27"
+   "price": 21430,
+   "since": "2026-11-30"
   },
   "clubmed-sun/magna-marbella/easter-2/2027-04-03": {
    "price": 4896,
@@ -315,8 +315,8 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/la-caravelle/easter-2/2027-04-03": {
-   "price": 4828,
-   "since": "2026-11-17"
+   "price": 5260,
+   "since": "2026-11-30"
   },
   "clubmed-sun/la-palmeraie-marrakech/easter-2/2027-04-03": {
    "price": 3828,
@@ -355,8 +355,8 @@
    "since": "2026-11-17"
   },
   "clubmed-sun/cancun/easter-2/2027-04-03": {
-   "price": 5098,
-   "since": "2026-10-21"
+   "price": 4044,
+   "since": "2026-11-30"
   },
   "clubmed-sun/miches-playa-esmeralda/easter-2/2027-04-03": {
    "price": 5200,

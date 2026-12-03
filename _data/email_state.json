@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -47,16 +47,16 @@
    "since": "2026-11-04"
   },
   "clubmed-ski/val-disere/february-half-term/2027-02-14": {
-   "price": 23572,
-   "since": "2026-11-30"
+   "price": 20046,
+   "since": "2026-12-03"
   },
   "clubmed-ski/val-disere/easter-1/2027-03-28": {
    "price": 11456,
    "since": "2026-11-10"
   },
   "clubmed-ski/val-disere/easter-2/2027-04-04": {
-   "price": 8654,
-   "since": "2026-11-17"
+   "price": 10036,
+   "since": "2026-12-03"
   },
   "clubmed-ski/les-arcs/christmas/2026-12-20": {
    "price": 10874,
@@ -67,16 +67,16 @@
    "since": "2026-11-30"
   },
   "clubmed-ski/les-arcs/february-half-term/2027-02-14": {
-   "price": 11600,
-   "since": "2026-11-27"
+   "price": 12640,
+   "since": "2026-12-03"
   },
   "clubmed-ski/les-arcs/easter-1/2027-03-28": {
    "price": 8650,
    "since": "2026-11-18"
   },
   "clubmed-ski/les-arcs/easter-2/2027-04-04": {
-   "price": 7794,
-   "since": "2026-11-28"
+   "price": 9158,
+   "since": "2026-12-03"
   },
   "clubmed-ski/la-plagne-2100/christmas/2026-12-20": {
    "price": 9172,
@@ -87,8 +87,8 @@
    "since": "2026-10-27"
   },
   "clubmed-ski/la-plagne-2100/february-half-term/2027-02-14": {
-   "price": 9784,
-   "since": "2026-10-01"
+   "price": 9216,
+   "since": "2026-12-03"
   },
   "clubmed-ski/la-plagne-2100/easter-1/2027-03-28": {
    "price": 6616,
@@ -99,8 +99,8 @@
    "since": "2026-10-01"
   },
   "clubmed-ski/peisey-vallandry/christmas/2026-12-20": {
-   "price": 9476,
-   "since": "2026-12-02"
+   "price": 8198,
+   "since": "2026-12-03"
   },
   "clubmed-ski/peisey-vallandry/new-year/2026-12-27": {
    "price": 12054,
@@ -135,8 +135,8 @@
    "since": "2026-11-27"
   },
   "clubmed-ski/alpe-dhuez/easter-2/2027-04-04": {
-   "price": 6820,
-   "since": "2026-11-17"
+   "price": 7634,
+   "since": "2026-12-03"
   },
   "clubmed-ski/la-rosiere/christmas/2026-12-20": {
    "price": 9742,
@@ -155,16 +155,16 @@
    "since": "2026-10-21"
   },
   "clubmed-ski/la-rosiere/easter-2/2027-04-04": {
-   "price": 7278,
-   "since": "2026-11-17"
+   "price": 8080,
+   "since": "2026-12-03"
   },
   "clubmed-ski/valmorel/christmas/2026-12-20": {
    "price": 8518,
    "since": "2026-11-20"
   },
   "clubmed-ski/valmorel/new-year/2026-12-27": {
-   "price": 9922,
-   "since": "2026-12-02"
+   "price": 10924,
+   "since": "2026-12-03"
   },
   "clubmed-ski/valmorel/february-half-term/2027-02-14": {
    "price": 10640,
@@ -183,8 +183,8 @@
    "since": "2026-11-17"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
-   "price": 7084,
-   "since": "2026-11-25"
+   "price": 8322,
+   "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/christmas/2026-12-20": {
    "price": 8844,
@@ -195,40 +195,40 @@
    "since": "2026-11-27"
   },
   "clubmed-ski/serre-chevalier/february-half-term/2027-02-14": {
-   "price": 10480,
-   "since": "2026-10-21"
+   "price": 11378,
+   "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/easter-1/2027-03-27": {
-   "price": 7436,
-   "since": "2026-12-02"
+   "price": 8736,
+   "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/easter-2/2027-04-03": {
-   "price": 6580,
-   "since": "2026-10-21"
+   "price": 7642,
+   "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/may-half-term/2027-05-30": {
-   "price": 6728,
-   "since": "2026-11-20"
+   "price": 7476,
+   "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-1/2027-07-25": {
-   "price": 6897,
-   "since": "2026-11-20"
+   "price": 7664,
+   "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-2/2027-08-01": {
-   "price": 7169,
-   "since": "2026-11-20"
+   "price": 7966,
+   "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-3/2027-08-08": {
-   "price": 7169,
-   "since": "2026-11-20"
+   "price": 7966,
+   "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-4/2027-08-15": {
-   "price": 7169,
-   "since": "2026-11-20"
+   "price": 7966,
+   "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-5/2027-08-22": {
-   "price": 6775,
-   "since": "2026-11-20"
+   "price": 7528,
+   "since": "2026-12-03"
   },
   "markwarner-sun/aeolian-village/may-half-term/2027-06-02": {
    "price": 4146,
@@ -255,28 +255,28 @@
    "since": "2026-10-01"
   },
   "markwarner-sun/lemnos-beach-resort/may-half-term/2027-05-28": {
-   "price": 5999,
-   "since": "2026-11-20"
+   "price": 6666,
+   "since": "2026-12-03"
   },
   "markwarner-sun/lemnos-beach-resort/summer-1/2027-07-23": {
-   "price": 5837,
-   "since": "2026-11-20"
+   "price": 6326,
+   "since": "2026-12-03"
   },
   "markwarner-sun/lemnos-beach-resort/summer-2/2027-07-30": {
-   "price": 5837,
-   "since": "2026-11-20"
+   "price": 6416,
+   "since": "2026-12-03"
   },
   "markwarner-sun/lemnos-beach-resort/summer-3/2027-08-06": {
-   "price": 5837,
-   "since": "2026-11-20"
+   "price": 6486,
+   "since": "2026-12-03"
   },
   "markwarner-sun/lemnos-beach-resort/summer-4/2027-08-13": {
-   "price": 5837,
-   "since": "2026-11-20"
+   "price": 6486,
+   "since": "2026-12-03"
   },
   "markwarner-sun/lemnos-beach-resort/summer-5/2027-08-20": {
-   "price": 5837,
-   "since": "2026-11-20"
+   "price": 6486,
+   "since": "2026-12-03"
   },
   "markwarner-sun/phokaia-beach-resort/may-half-term/2027-06-01": {
    "price": 4671,
@@ -487,8 +487,8 @@
    "since": "2026-10-17"
   },
   "clubmed-sun/da-balaia/summer-5/2027-08-21": {
-   "price": 6432,
-   "since": "2026-11-17"
+   "price": 6752,
+   "since": "2026-12-03"
   },
   "clubmed-sun/la-caravelle/may-half-term/2027-05-29": {
    "price": 4488,
@@ -679,8 +679,8 @@
    "since": "2026-10-17"
   },
   "clubmed-sun/djerba-la-douce/summer-5/2027-08-21": {
-   "price": 3736,
-   "since": "2026-12-02"
+   "price": 3928,
+   "since": "2026-12-03"
   },
   "clubmed-sun/phuket/may-half-term/2027-05-29": {
    "price": 3330,
@@ -755,8 +755,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/summer-1/2027-07-24": {
-   "price": 3750,
-   "since": "2026-12-02"
+   "price": 4194,
+   "since": "2026-12-03"
   },
   "clubmed-sun/la-pointe-aux-canonniers/summer-2/2027-07-31": {
    "price": 4176,
@@ -767,8 +767,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/summer-4/2027-08-14": {
-   "price": 4464,
-   "since": "2026-10-17"
+   "price": 3978,
+   "since": "2026-12-03"
   },
   "clubmed-sun/la-pointe-aux-canonniers/summer-5/2027-08-21": {
    "price": 3582,
@@ -791,8 +791,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/seychelles/summer-4/2027-08-14": {
-   "price": 7762,
-   "since": "2026-11-17"
+   "price": 8532,
+   "since": "2026-12-03"
   },
   "clubmed-sun/seychelles/summer-5/2027-08-21": {
    "price": 6990,
@@ -875,28 +875,28 @@
    "since": "2026-10-30"
   },
   "markwarner-sun/phokaia-beach-resort/may-half-term/2027-05-29": {
-   "price": 6485,
-   "since": "2026-11-20"
+   "price": 7206,
+   "since": "2026-12-03"
   },
   "markwarner-sun/phokaia-beach-resort/summer-1/2027-07-24": {
-   "price": 6939,
-   "since": "2026-11-20"
+   "price": 7711,
+   "since": "2026-12-03"
   },
   "markwarner-sun/phokaia-beach-resort/summer-2/2027-07-31": {
-   "price": 7086,
-   "since": "2026-11-20"
+   "price": 7794,
+   "since": "2026-12-03"
   },
   "markwarner-sun/phokaia-beach-resort/summer-3/2027-08-07": {
-   "price": 7086,
-   "since": "2026-11-20"
+   "price": 7794,
+   "since": "2026-12-03"
   },
   "markwarner-sun/phokaia-beach-resort/summer-4/2027-08-14": {
-   "price": 7086,
-   "since": "2026-11-20"
+   "price": 7794,
+   "since": "2026-12-03"
   },
   "markwarner-sun/phokaia-beach-resort/summer-5/2027-08-21": {
-   "price": 6728,
-   "since": "2026-11-20"
+   "price": 7476,
+   "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-26": {
    "price": 12962,

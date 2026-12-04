@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
    "since": "2026-10-01"
   },
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
-   "price": 16692,
-   "since": "2026-11-14"
+   "price": 15716,
+   "since": "2026-12-04"
   },
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
    "price": 12938,
@@ -55,8 +55,8 @@
    "since": "2026-11-10"
   },
   "clubmed-ski/val-disere/easter-2/2027-04-04": {
-   "price": 10036,
-   "since": "2026-12-03"
+   "price": 10562,
+   "since": "2026-12-04"
   },
   "clubmed-ski/les-arcs/christmas/2026-12-20": {
    "price": 10874,
@@ -119,8 +119,8 @@
    "since": "2026-11-17"
   },
   "clubmed-ski/alpe-dhuez/christmas/2026-12-20": {
-   "price": 10044,
-   "since": "2026-11-26"
+   "price": 9424,
+   "since": "2026-12-04"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
    "price": 12452,
@@ -179,8 +179,8 @@
    "since": "2026-11-25"
   },
   "clubmed-ski/grand-massif/new-year/2026-12-27": {
-   "price": 11256,
-   "since": "2026-11-17"
+   "price": 10238,
+   "since": "2026-12-04"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
    "price": 8322,
@@ -191,8 +191,8 @@
    "since": "2026-10-21"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-27": {
-   "price": 13244,
-   "since": "2026-11-27"
+   "price": 11914,
+   "since": "2026-12-04"
   },
   "clubmed-ski/serre-chevalier/february-half-term/2027-02-14": {
    "price": 11378,
@@ -315,8 +315,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-caravelle/easter-2/2027-04-03": {
-   "price": 5668,
-   "since": "2026-12-02"
+   "price": 6178,
+   "since": "2026-12-04"
   },
   "clubmed-sun/la-palmeraie-marrakech/easter-2/2027-04-03": {
    "price": 4494,

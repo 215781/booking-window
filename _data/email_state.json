@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -123,8 +123,8 @@
    "since": "2026-12-05"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 12452,
-   "since": "2026-12-02"
+   "price": 14706,
+   "since": "2026-12-06"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 10976,
@@ -315,8 +315,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-caravelle/easter-2/2027-04-03": {
-   "price": 6178,
-   "since": "2026-12-04"
+   "price": 5668,
+   "since": "2026-12-06"
   },
   "clubmed-sun/la-palmeraie-marrakech/easter-2/2027-04-03": {
    "price": 4494,

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -99,8 +99,8 @@
    "since": "2026-10-01"
   },
   "clubmed-ski/peisey-vallandry/christmas/2026-12-20": {
-   "price": 8198,
-   "since": "2026-12-03"
+   "price": 9476,
+   "since": "2026-12-09"
   },
   "clubmed-ski/peisey-vallandry/new-year/2026-12-27": {
    "price": 12054,
@@ -123,8 +123,8 @@
    "since": "2026-12-08"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 14706,
-   "since": "2026-12-06"
+   "price": 12452,
+   "since": "2026-12-09"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 10976,
@@ -183,16 +183,16 @@
    "since": "2026-12-04"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
-   "price": 8322,
-   "since": "2026-12-03"
+   "price": 7910,
+   "since": "2026-12-09"
   },
   "clubmed-ski/serre-chevalier/christmas/2026-12-20": {
    "price": 8844,
    "since": "2026-10-21"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-27": {
-   "price": 13382,
-   "since": "2026-12-08"
+   "price": 11914,
+   "since": "2026-12-09"
   },
   "clubmed-ski/serre-chevalier/february-half-term/2027-02-14": {
    "price": 11378,
@@ -255,28 +255,28 @@
    "since": "2026-10-01"
   },
   "markwarner-sun/lemnos-beach-resort/may-half-term/2027-05-28": {
-   "price": 6666,
-   "since": "2026-12-03"
+   "price": 7106,
+   "since": "2026-12-09"
   },
   "markwarner-sun/lemnos-beach-resort/summer-1/2027-07-23": {
-   "price": 6326,
-   "since": "2026-12-03"
+   "price": 6991,
+   "since": "2026-12-09"
   },
   "markwarner-sun/lemnos-beach-resort/summer-2/2027-07-30": {
-   "price": 6416,
-   "since": "2026-12-03"
+   "price": 6991,
+   "since": "2026-12-09"
   },
   "markwarner-sun/lemnos-beach-resort/summer-3/2027-08-06": {
-   "price": 6486,
-   "since": "2026-12-03"
+   "price": 7081,
+   "since": "2026-12-09"
   },
   "markwarner-sun/lemnos-beach-resort/summer-4/2027-08-13": {
-   "price": 6486,
-   "since": "2026-12-03"
+   "price": 7081,
+   "since": "2026-12-09"
   },
   "markwarner-sun/lemnos-beach-resort/summer-5/2027-08-20": {
-   "price": 6486,
-   "since": "2026-12-03"
+   "price": 7156,
+   "since": "2026-12-09"
   },
   "markwarner-sun/phokaia-beach-resort/may-half-term/2027-06-01": {
    "price": 4671,
@@ -351,8 +351,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/punta-cana/easter-2/2027-04-03": {
-   "price": 6074,
-   "since": "2026-12-02"
+   "price": 4686,
+   "since": "2026-12-09"
   },
   "clubmed-sun/cancun/easter-2/2027-04-03": {
    "price": 4044,

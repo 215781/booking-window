@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -127,8 +127,8 @@
    "since": "2026-12-09"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
-   "price": 10976,
-   "since": "2026-11-21"
+   "price": 12016,
+   "since": "2026-12-10"
   },
   "clubmed-ski/alpe-dhuez/easter-1/2027-03-28": {
    "price": 8328,
@@ -163,8 +163,8 @@
    "since": "2026-11-20"
   },
   "clubmed-ski/valmorel/new-year/2026-12-27": {
-   "price": 10924,
-   "since": "2026-12-03"
+   "price": 9922,
+   "since": "2026-12-10"
   },
   "clubmed-ski/valmorel/february-half-term/2027-02-14": {
    "price": 10640,
@@ -183,8 +183,8 @@
    "since": "2026-12-04"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
-   "price": 7910,
-   "since": "2026-12-09"
+   "price": 8302,
+   "since": "2026-12-10"
   },
   "clubmed-ski/serre-chevalier/christmas/2026-12-20": {
    "price": 8844,
@@ -227,8 +227,8 @@
    "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-5/2027-08-22": {
-   "price": 7528,
-   "since": "2026-12-03"
+   "price": 7968,
+   "since": "2026-12-10"
   },
   "markwarner-sun/aeolian-village/may-half-term/2027-06-02": {
    "price": 4146,

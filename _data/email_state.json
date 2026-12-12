@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -35,8 +35,8 @@
    "since": "2026-11-20"
   },
   "clubmed-ski/val-thorens/easter-1/2027-03-28": {
-   "price": 10424,
-   "since": "2026-11-12"
+   "price": 8192,
+   "since": "2026-12-11"
   },
   "clubmed-ski/val-thorens/easter-2/2027-04-04": {
    "price": 7116,
@@ -331,8 +331,8 @@
    "since": "2026-11-17"
   },
   "clubmed-sun/phuket/easter-2/2027-04-03": {
-   "price": 4120,
-   "since": "2026-11-27"
+   "price": 3768,
+   "since": "2026-12-12"
   },
   "clubmed-sun/the-finolhu-villas/easter-2/2027-04-03": {
    "price": 9978,
@@ -383,8 +383,8 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/phuket/easter-1/2027-03-27": {
-   "price": 4494,
-   "since": "2026-11-25"
+   "price": 4106,
+   "since": "2026-12-12"
   },
   "clubmed-sun/the-finolhu-villas/easter-1/2027-03-27": {
    "price": 9978,

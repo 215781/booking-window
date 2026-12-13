@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -35,8 +35,8 @@
    "since": "2026-11-20"
   },
   "clubmed-ski/val-thorens/easter-1/2027-03-28": {
-   "price": 8192,
-   "since": "2026-12-11"
+   "price": 9999,
+   "since": "2026-12-12"
   },
   "clubmed-ski/val-thorens/easter-2/2027-04-04": {
    "price": 7116,
@@ -99,8 +99,8 @@
    "since": "2026-10-01"
   },
   "clubmed-ski/peisey-vallandry/christmas/2026-12-20": {
-   "price": 9476,
-   "since": "2026-12-09"
+   "price": 8612,
+   "since": "2026-12-12"
   },
   "clubmed-ski/peisey-vallandry/new-year/2026-12-27": {
    "price": 12054,
@@ -343,8 +343,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-2/2027-04-03": {
-   "price": 5328,
-   "since": "2026-11-17"
+   "price": 4598,
+   "since": "2026-12-12"
   },
   "clubmed-sun/seychelles/easter-2/2027-04-03": {
    "price": 7710,

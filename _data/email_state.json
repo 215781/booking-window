@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -123,8 +123,8 @@
    "since": "2026-12-08"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 12452,
-   "since": "2026-12-09"
+   "price": 14706,
+   "since": "2026-12-13"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 12016,
@@ -195,8 +195,8 @@
    "since": "2026-12-09"
   },
   "clubmed-ski/serre-chevalier/february-half-term/2027-02-14": {
-   "price": 11378,
-   "since": "2026-12-03"
+   "price": 12508,
+   "since": "2026-12-13"
   },
   "clubmed-ski/serre-chevalier/easter-1/2027-03-27": {
    "price": 8736,
@@ -427,8 +427,8 @@
    "since": "2026-11-26"
   },
   "clubmed-sun/gregolimano/summer-2/2027-07-31": {
-   "price": 7314,
-   "since": "2026-10-17"
+   "price": 8256,
+   "since": "2026-12-13"
   },
   "clubmed-sun/gregolimano/summer-3/2027-08-07": {
    "price": 8350,

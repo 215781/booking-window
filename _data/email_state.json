@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -39,12 +39,12 @@
    "since": "2026-12-12"
   },
   "clubmed-ski/val-thorens/easter-2/2027-04-04": {
-   "price": 7116,
-   "since": "2026-12-02"
+   "price": 7532,
+   "since": "2026-12-15"
   },
   "clubmed-ski/val-disere/new-year/2026-12-27": {
-   "price": 20832,
-   "since": "2026-11-04"
+   "price": 15692,
+   "since": "2026-12-15"
   },
   "clubmed-ski/val-disere/february-half-term/2027-02-14": {
    "price": 23572,
@@ -123,8 +123,8 @@
    "since": "2026-12-08"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 14706,
-   "since": "2026-12-13"
+   "price": 12452,
+   "since": "2026-12-15"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 12016,
@@ -171,8 +171,8 @@
    "since": "2026-11-16"
   },
   "clubmed-ski/valmorel/easter-1/2027-03-28": {
-   "price": 6404,
-   "since": "2026-11-06"
+   "price": 6034,
+   "since": "2026-12-15"
   },
   "clubmed-ski/grand-massif/christmas/2026-12-20": {
    "price": 8652,
@@ -327,8 +327,8 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/djerba-la-douce/easter-2/2027-04-03": {
-   "price": 3098,
-   "since": "2026-11-17"
+   "price": 3274,
+   "since": "2026-12-15"
   },
   "clubmed-sun/phuket/easter-2/2027-04-03": {
    "price": 3768,
@@ -343,8 +343,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-2/2027-04-03": {
-   "price": 4598,
-   "since": "2026-12-12"
+   "price": 5256,
+   "since": "2026-12-15"
   },
   "clubmed-sun/seychelles/easter-2/2027-04-03": {
    "price": 7710,
@@ -663,8 +663,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/djerba-la-douce/summer-1/2027-07-24": {
-   "price": 3502,
-   "since": "2026-12-02"
+   "price": 3322,
+   "since": "2026-12-15"
   },
   "clubmed-sun/djerba-la-douce/summer-2/2027-07-31": {
    "price": 4782,
@@ -905,6 +905,10 @@
   "clubmed-sun/punta-cana/easter-1/2027-03-28": {
    "price": 5994,
    "since": "2026-11-28"
+  },
+  "clubmed-ski/grand-massif/new-year/2026-12-26": {
+   "price": 10094,
+   "since": "2026-12-15"
   }
  },
  "lastAlert": {},

@@ -99,8 +99,8 @@
    "since": "2026-10-01"
   },
   "clubmed-ski/peisey-vallandry/christmas/2026-12-20": {
-   "price": 8612,
-   "since": "2026-12-12"
+   "price": 9476,
+   "since": "2026-12-16"
   },
   "clubmed-ski/peisey-vallandry/new-year/2026-12-27": {
    "price": 12054,
@@ -395,8 +395,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-1/2027-03-27": {
-   "price": 3954,
-   "since": "2026-11-17"
+   "price": 4516,
+   "since": "2026-12-16"
   },
   "clubmed-sun/seychelles/easter-1/2027-03-27": {
    "price": 7248,
@@ -899,7 +899,7 @@
    "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-26": {
-   "price": 11800,
+   "price": 10642,
    "since": "2026-12-16"
   },
   "clubmed-sun/punta-cana/easter-1/2027-03-28": {
@@ -907,7 +907,7 @@
    "since": "2026-11-28"
   },
   "clubmed-ski/grand-massif/new-year/2026-12-26": {
-   "price": 12394,
+   "price": 11602,
    "since": "2026-12-16"
   }
  },

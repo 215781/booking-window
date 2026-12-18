@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
    "price": 11788,
@@ -43,8 +43,8 @@
    "since": "2026-12-15"
   },
   "clubmed-ski/val-disere/new-year/2026-12-27": {
-   "price": 15692,
-   "since": "2026-12-15"
+   "price": 14270,
+   "since": "2026-12-18"
   },
   "clubmed-ski/val-disere/february-half-term/2027-02-14": {
    "price": 23572,
@@ -163,8 +163,8 @@
    "since": "2026-12-17"
   },
   "clubmed-ski/valmorel/new-year/2026-12-27": {
-   "price": 11912,
-   "since": "2026-12-16"
+   "price": 10406,
+   "since": "2026-12-18"
   },
   "clubmed-ski/valmorel/february-half-term/2027-02-14": {
    "price": 10640,
@@ -383,8 +383,8 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/phuket/easter-1/2027-03-27": {
-   "price": 4494,
-   "since": "2026-12-17"
+   "price": 4106,
+   "since": "2026-12-18"
   },
   "clubmed-sun/the-finolhu-villas/easter-1/2027-03-27": {
    "price": 9978,
@@ -899,8 +899,8 @@
    "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-26": {
-   "price": 10642,
-   "since": "2026-12-16"
+   "price": 13106,
+   "since": "2026-12-18"
   },
   "clubmed-sun/punta-cana/easter-1/2027-03-28": {
    "price": 5994,

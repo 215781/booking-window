@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "baselines": {
   "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
-   "price": 11788,
-   "since": "2026-10-01"
+   "price": 13340,
+   "since": "2026-12-19"
   },
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
    "price": 15716,
@@ -67,8 +67,8 @@
    "since": "2026-11-30"
   },
   "clubmed-ski/les-arcs/february-half-term/2027-02-14": {
-   "price": 12640,
-   "since": "2026-12-03"
+   "price": 13268,
+   "since": "2026-12-19"
   },
   "clubmed-ski/les-arcs/easter-1/2027-03-28": {
    "price": 8650,
@@ -99,12 +99,12 @@
    "since": "2026-10-01"
   },
   "clubmed-ski/peisey-vallandry/christmas/2026-12-20": {
-   "price": 8198,
-   "since": "2026-12-17"
+   "price": 9476,
+   "since": "2026-12-19"
   },
   "clubmed-ski/peisey-vallandry/new-year/2026-12-27": {
-   "price": 12054,
-   "since": "2026-10-09"
+   "price": 11143,
+   "since": "2026-12-19"
   },
   "clubmed-ski/peisey-vallandry/february-half-term/2027-02-14": {
    "price": 11004,
@@ -123,8 +123,8 @@
    "since": "2026-12-08"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 11326,
-   "since": "2026-12-17"
+   "price": 12452,
+   "since": "2026-12-19"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 12016,
@@ -159,12 +159,12 @@
    "since": "2026-12-03"
   },
   "clubmed-ski/valmorel/christmas/2026-12-20": {
-   "price": 7745,
-   "since": "2026-12-17"
+   "price": 9576,
+   "since": "2026-12-19"
   },
   "clubmed-ski/valmorel/new-year/2026-12-27": {
-   "price": 10406,
-   "since": "2026-12-18"
+   "price": 12898,
+   "since": "2026-12-19"
   },
   "clubmed-ski/valmorel/february-half-term/2027-02-14": {
    "price": 10640,
@@ -383,8 +383,8 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/phuket/easter-1/2027-03-27": {
-   "price": 4106,
-   "since": "2026-12-18"
+   "price": 4494,
+   "since": "2026-12-19"
   },
   "clubmed-sun/the-finolhu-villas/easter-1/2027-03-27": {
    "price": 9978,
@@ -611,8 +611,8 @@
    "since": "2026-10-17"
   },
   "clubmed-sun/opio-en-provence/may-half-term/2027-05-29": {
-   "price": 5082,
-   "since": "2026-11-19"
+   "price": 4626,
+   "since": "2026-12-19"
   },
   "clubmed-sun/opio-en-provence/summer-1/2027-07-24": {
    "price": 6544,

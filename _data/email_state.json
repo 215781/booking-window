@@ -1,11 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "baselines": {
-  "clubmed-ski/tignes-val-claret/christmas/2026-12-20": {
-   "price": 13340,
-   "since": "2026-12-19"
-  },
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
    "price": 15716,
    "since": "2026-12-04"
@@ -21,10 +17,6 @@
   "clubmed-ski/tignes-val-claret/easter-2/2027-04-04": {
    "price": 9262,
    "since": "2026-12-02"
-  },
-  "clubmed-ski/val-thorens/christmas/2026-12-20": {
-   "price": 9950,
-   "since": "2026-11-26"
   },
   "clubmed-ski/val-thorens/new-year/2026-12-27": {
    "price": 12588,
@@ -58,10 +50,6 @@
    "price": 10562,
    "since": "2026-12-04"
   },
-  "clubmed-ski/les-arcs/christmas/2026-12-20": {
-   "price": 10874,
-   "since": "2026-11-17"
-  },
   "clubmed-ski/les-arcs/new-year/2026-12-27": {
    "price": 17560,
    "since": "2026-11-30"
@@ -77,10 +65,6 @@
   "clubmed-ski/les-arcs/easter-2/2027-04-04": {
    "price": 9158,
    "since": "2026-12-03"
-  },
-  "clubmed-ski/la-plagne-2100/christmas/2026-12-20": {
-   "price": 9172,
-   "since": "2026-10-01"
   },
   "clubmed-ski/la-plagne-2100/new-year/2026-12-27": {
    "price": 14968,
@@ -98,10 +82,6 @@
    "price": 6724,
    "since": "2026-10-01"
   },
-  "clubmed-ski/peisey-vallandry/christmas/2026-12-20": {
-   "price": 9476,
-   "since": "2026-12-19"
-  },
   "clubmed-ski/peisey-vallandry/new-year/2026-12-27": {
    "price": 11143,
    "since": "2026-12-19"
@@ -118,13 +98,9 @@
    "price": 6166,
    "since": "2026-11-17"
   },
-  "clubmed-ski/alpe-dhuez/christmas/2026-12-20": {
-   "price": 9424,
-   "since": "2026-12-08"
-  },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 12452,
-   "since": "2026-12-19"
+   "price": 14706,
+   "since": "2026-12-20"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 12016,
@@ -137,10 +113,6 @@
   "clubmed-ski/alpe-dhuez/easter-2/2027-04-04": {
    "price": 7634,
    "since": "2026-12-03"
-  },
-  "clubmed-ski/la-rosiere/christmas/2026-12-20": {
-   "price": 9742,
-   "since": "2026-11-17"
   },
   "clubmed-ski/la-rosiere/new-year/2026-12-27": {
    "price": 11900,
@@ -158,10 +130,6 @@
    "price": 8080,
    "since": "2026-12-03"
   },
-  "clubmed-ski/valmorel/christmas/2026-12-20": {
-   "price": 9576,
-   "since": "2026-12-19"
-  },
   "clubmed-ski/valmorel/new-year/2026-12-27": {
    "price": 12898,
    "since": "2026-12-19"
@@ -174,10 +142,6 @@
    "price": 6630,
    "since": "2026-12-16"
   },
-  "clubmed-ski/grand-massif/christmas/2026-12-20": {
-   "price": 8652,
-   "since": "2026-11-25"
-  },
   "clubmed-ski/grand-massif/new-year/2026-12-27": {
    "price": 10238,
    "since": "2026-12-04"
@@ -185,10 +149,6 @@
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
    "price": 8302,
    "since": "2026-12-10"
-  },
-  "clubmed-ski/serre-chevalier/christmas/2026-12-20": {
-   "price": 8844,
-   "since": "2026-10-21"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-27": {
    "price": 11914,
@@ -301,10 +261,6 @@
   "markwarner-sun/phokaia-beach-resort/summer-5/2027-08-24": {
    "price": 7216,
    "since": "2026-11-03"
-  },
-  "clubmed-ski/val-disere/christmas/2026-12-20": {
-   "price": 21430,
-   "since": "2026-11-30"
   },
   "clubmed-sun/magna-marbella/easter-2/2027-04-03": {
    "price": 5748,
@@ -907,8 +863,8 @@
    "since": "2026-11-28"
   },
   "clubmed-ski/grand-massif/new-year/2026-12-26": {
-   "price": 11602,
-   "since": "2026-12-16"
+   "price": 13700,
+   "since": "2026-12-20"
   }
  },
  "lastAlert": {},

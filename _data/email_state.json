@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "baselines": {
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
    "price": 15716,
@@ -319,8 +319,8 @@
    "since": "2026-11-14"
   },
   "clubmed-sun/magna-marbella/easter-1/2027-03-27": {
-   "price": 5110,
-   "since": "2026-12-02"
+   "price": 4262,
+   "since": "2026-12-22"
   },
   "clubmed-sun/da-balaia/easter-1/2027-03-27": {
    "price": 3698,
@@ -351,8 +351,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-1/2027-03-27": {
-   "price": 4516,
-   "since": "2026-12-16"
+   "price": 4128,
+   "since": "2026-12-22"
   },
   "clubmed-sun/seychelles/easter-1/2027-03-27": {
    "price": 7248,
@@ -659,8 +659,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/phuket/summer-5/2027-08-21": {
-   "price": 3468,
-   "since": "2026-12-02"
+   "price": 3792,
+   "since": "2026-12-22"
   },
   "clubmed-sun/the-finolhu-villas/may-half-term/2027-05-29": {
    "price": 7826,
@@ -863,8 +863,8 @@
    "since": "2026-11-28"
   },
   "clubmed-ski/grand-massif/new-year/2026-12-26": {
-   "price": 16702,
-   "since": "2026-12-21"
+   "price": 13700,
+   "since": "2026-12-22"
   }
  },
  "lastAlert": {},

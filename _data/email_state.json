@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "baselines": {
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
    "price": 15716,
@@ -43,8 +43,8 @@
    "since": "2026-12-05"
   },
   "clubmed-ski/val-disere/easter-1/2027-03-28": {
-   "price": 11456,
-   "since": "2026-11-10"
+   "price": 10302,
+   "since": "2026-12-23"
   },
   "clubmed-ski/val-disere/easter-2/2027-04-04": {
    "price": 10562,
@@ -99,8 +99,8 @@
    "since": "2026-11-17"
   },
   "clubmed-ski/alpe-dhuez/new-year/2026-12-27": {
-   "price": 14706,
-   "since": "2026-12-20"
+   "price": 11890,
+   "since": "2026-12-23"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
    "price": 12016,
@@ -155,8 +155,8 @@
    "since": "2026-12-09"
   },
   "clubmed-ski/serre-chevalier/february-half-term/2027-02-14": {
-   "price": 11378,
-   "since": "2026-12-16"
+   "price": 12508,
+   "since": "2026-12-23"
   },
   "clubmed-ski/serre-chevalier/easter-1/2027-03-27": {
    "price": 8736,
@@ -287,8 +287,8 @@
    "since": "2026-12-15"
   },
   "clubmed-sun/phuket/easter-2/2027-04-03": {
-   "price": 3768,
-   "since": "2026-12-12"
+   "price": 4120,
+   "since": "2026-12-23"
   },
   "clubmed-sun/the-finolhu-villas/easter-2/2027-04-03": {
    "price": 9978,
@@ -351,8 +351,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-1/2027-03-27": {
-   "price": 4128,
-   "since": "2026-12-22"
+   "price": 4516,
+   "since": "2026-12-23"
   },
   "clubmed-sun/seychelles/easter-1/2027-03-27": {
    "price": 7248,
@@ -371,8 +371,8 @@
    "since": "2026-11-14"
   },
   "clubmed-ski/grand-massif/february-half-term/2027-02-14": {
-   "price": 11356,
-   "since": "2026-10-10"
+   "price": 10222,
+   "since": "2026-12-23"
   },
   "clubmed-sun/gregolimano/may-half-term/2027-05-29": {
    "price": 4314,

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "baselines": {
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
    "price": 15716,
@@ -167,8 +167,8 @@
    "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/may-half-term/2027-05-30": {
-   "price": 7476,
-   "since": "2026-12-03"
+   "price": 7076,
+   "since": "2026-12-24"
   },
   "markwarner-sun/paleros-beach-resort/summer-1/2027-07-25": {
    "price": 7664,
@@ -187,8 +187,8 @@
    "since": "2026-12-03"
   },
   "markwarner-sun/paleros-beach-resort/summer-5/2027-08-22": {
-   "price": 7968,
-   "since": "2026-12-10"
+   "price": 7568,
+   "since": "2026-12-24"
   },
   "markwarner-sun/aeolian-village/may-half-term/2027-06-02": {
    "price": 4146,
@@ -215,28 +215,28 @@
    "since": "2026-10-01"
   },
   "markwarner-sun/lemnos-beach-resort/may-half-term/2027-05-28": {
-   "price": 7106,
-   "since": "2026-12-09"
+   "price": 6706,
+   "since": "2026-12-24"
   },
   "markwarner-sun/lemnos-beach-resort/summer-1/2027-07-23": {
-   "price": 6991,
-   "since": "2026-12-09"
+   "price": 6591,
+   "since": "2026-12-24"
   },
   "markwarner-sun/lemnos-beach-resort/summer-2/2027-07-30": {
-   "price": 6991,
-   "since": "2026-12-09"
+   "price": 6591,
+   "since": "2026-12-24"
   },
   "markwarner-sun/lemnos-beach-resort/summer-3/2027-08-06": {
-   "price": 7081,
-   "since": "2026-12-09"
+   "price": 6681,
+   "since": "2026-12-24"
   },
   "markwarner-sun/lemnos-beach-resort/summer-4/2027-08-13": {
-   "price": 7081,
-   "since": "2026-12-09"
+   "price": 6681,
+   "since": "2026-12-24"
   },
   "markwarner-sun/lemnos-beach-resort/summer-5/2027-08-20": {
-   "price": 7156,
-   "since": "2026-12-09"
+   "price": 6756,
+   "since": "2026-12-24"
   },
   "markwarner-sun/phokaia-beach-resort/may-half-term/2027-06-01": {
    "price": 4671,
@@ -371,8 +371,8 @@
    "since": "2026-11-14"
   },
   "clubmed-ski/grand-massif/february-half-term/2027-02-14": {
-   "price": 10222,
-   "since": "2026-12-23"
+   "price": 11742,
+   "since": "2026-12-24"
   },
   "clubmed-sun/gregolimano/may-half-term/2027-05-29": {
    "price": 4314,
@@ -831,40 +831,40 @@
    "since": "2026-10-30"
   },
   "markwarner-sun/phokaia-beach-resort/may-half-term/2027-05-29": {
-   "price": 7206,
-   "since": "2026-12-03"
+   "price": 6486,
+   "since": "2026-12-24"
   },
   "markwarner-sun/phokaia-beach-resort/summer-1/2027-07-24": {
-   "price": 7711,
-   "since": "2026-12-03"
+   "price": 7311,
+   "since": "2026-12-24"
   },
   "markwarner-sun/phokaia-beach-resort/summer-2/2027-07-31": {
-   "price": 7794,
-   "since": "2026-12-03"
+   "price": 7394,
+   "since": "2026-12-24"
   },
   "markwarner-sun/phokaia-beach-resort/summer-3/2027-08-07": {
-   "price": 7794,
-   "since": "2026-12-03"
+   "price": 7394,
+   "since": "2026-12-24"
   },
   "markwarner-sun/phokaia-beach-resort/summer-4/2027-08-14": {
-   "price": 7794,
-   "since": "2026-12-03"
+   "price": 7394,
+   "since": "2026-12-24"
   },
   "markwarner-sun/phokaia-beach-resort/summer-5/2027-08-21": {
-   "price": 7476,
-   "since": "2026-12-03"
+   "price": 7076,
+   "since": "2026-12-24"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-26": {
-   "price": 13106,
-   "since": "2026-12-18"
+   "price": 10642,
+   "since": "2026-12-24"
   },
   "clubmed-sun/punta-cana/easter-1/2027-03-28": {
    "price": 5994,
    "since": "2026-11-28"
   },
   "clubmed-ski/grand-massif/new-year/2026-12-26": {
-   "price": 13700,
-   "since": "2026-12-22"
+   "price": 16702,
+   "since": "2026-12-24"
   }
  },
  "lastAlert": {},

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "baselines": {
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
    "price": 15716,
@@ -47,8 +47,8 @@
    "since": "2026-12-23"
   },
   "clubmed-ski/val-disere/easter-2/2027-04-04": {
-   "price": 10562,
-   "since": "2026-12-04"
+   "price": 9608,
+   "since": "2026-12-25"
   },
   "clubmed-ski/les-arcs/new-year/2026-12-27": {
    "price": 17560,
@@ -171,20 +171,20 @@
    "since": "2026-12-24"
   },
   "markwarner-sun/paleros-beach-resort/summer-1/2027-07-25": {
-   "price": 7664,
-   "since": "2026-12-03"
+   "price": 7194,
+   "since": "2026-12-25"
   },
   "markwarner-sun/paleros-beach-resort/summer-2/2027-08-01": {
-   "price": 7966,
-   "since": "2026-12-03"
+   "price": 7436,
+   "since": "2026-12-25"
   },
   "markwarner-sun/paleros-beach-resort/summer-3/2027-08-08": {
-   "price": 7966,
-   "since": "2026-12-03"
+   "price": 7436,
+   "since": "2026-12-25"
   },
   "markwarner-sun/paleros-beach-resort/summer-4/2027-08-15": {
-   "price": 7966,
-   "since": "2026-12-03"
+   "price": 7436,
+   "since": "2026-12-25"
   },
   "markwarner-sun/paleros-beach-resort/summer-5/2027-08-22": {
    "price": 7568,
@@ -319,8 +319,8 @@
    "since": "2026-11-14"
   },
   "clubmed-sun/magna-marbella/easter-1/2027-03-27": {
-   "price": 4262,
-   "since": "2026-12-22"
+   "price": 5110,
+   "since": "2026-12-25"
   },
   "clubmed-sun/da-balaia/easter-1/2027-03-27": {
    "price": 3698,

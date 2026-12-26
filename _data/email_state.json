@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "baselines": {
   "clubmed-ski/tignes-val-claret/new-year/2026-12-27": {
-   "price": 15716,
-   "since": "2026-12-04"
+   "price": 13308,
+   "since": "2026-12-26"
   },
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
    "price": 12938,
@@ -55,16 +55,16 @@
    "since": "2026-11-30"
   },
   "clubmed-ski/les-arcs/february-half-term/2027-02-14": {
-   "price": 13268,
-   "since": "2026-12-19"
+   "price": 11600,
+   "since": "2026-12-26"
   },
   "clubmed-ski/les-arcs/easter-1/2027-03-28": {
    "price": 8650,
    "since": "2026-11-18"
   },
   "clubmed-ski/les-arcs/easter-2/2027-04-04": {
-   "price": 9158,
-   "since": "2026-12-03"
+   "price": 7794,
+   "since": "2026-12-26"
   },
   "clubmed-ski/la-plagne-2100/new-year/2026-12-27": {
    "price": 14968,
@@ -103,16 +103,16 @@
    "since": "2026-12-23"
   },
   "clubmed-ski/alpe-dhuez/february-half-term/2027-02-14": {
-   "price": 12016,
-   "since": "2026-12-10"
+   "price": 10976,
+   "since": "2026-12-26"
   },
   "clubmed-ski/alpe-dhuez/easter-1/2027-03-28": {
    "price": 8328,
    "since": "2026-11-27"
   },
   "clubmed-ski/alpe-dhuez/easter-2/2027-04-04": {
-   "price": 7634,
-   "since": "2026-12-03"
+   "price": 6498,
+   "since": "2026-12-26"
   },
   "clubmed-ski/la-rosiere/new-year/2026-12-27": {
    "price": 11900,
@@ -147,8 +147,8 @@
    "since": "2026-12-04"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
-   "price": 8302,
-   "since": "2026-12-10"
+   "price": 7126,
+   "since": "2026-12-26"
   },
   "clubmed-ski/serre-chevalier/new-year/2026-12-27": {
    "price": 11914,
@@ -163,8 +163,8 @@
    "since": "2026-12-03"
   },
   "clubmed-ski/serre-chevalier/easter-2/2027-04-03": {
-   "price": 7642,
-   "since": "2026-12-03"
+   "price": 6504,
+   "since": "2026-12-26"
   },
   "markwarner-sun/paleros-beach-resort/may-half-term/2027-05-30": {
    "price": 7076,
@@ -263,20 +263,20 @@
    "since": "2026-11-03"
   },
   "clubmed-sun/magna-marbella/easter-2/2027-04-03": {
-   "price": 5748,
-   "since": "2026-12-02"
+   "price": 4896,
+   "since": "2026-12-26"
   },
   "clubmed-sun/da-balaia/easter-2/2027-04-03": {
-   "price": 4386,
-   "since": "2026-12-02"
+   "price": 3738,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/easter-2/2027-04-03": {
-   "price": 6178,
-   "since": "2026-12-07"
+   "price": 5566,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmeraie-marrakech/easter-2/2027-04-03": {
-   "price": 4494,
-   "since": "2026-12-02"
+   "price": 3828,
+   "since": "2026-12-26"
   },
   "clubmed-sun/kani/easter-2/2027-04-03": {
    "price": 5472,
@@ -295,20 +295,20 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/la-plantation-d-albion/easter-2/2027-04-03": {
-   "price": 5836,
-   "since": "2026-12-02"
+   "price": 4970,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-2/2027-04-03": {
    "price": 5256,
    "since": "2026-12-15"
   },
   "clubmed-sun/seychelles/easter-2/2027-04-03": {
-   "price": 7710,
-   "since": "2026-12-02"
+   "price": 6564,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/easter-2/2027-04-03": {
-   "price": 4686,
-   "since": "2026-12-09"
+   "price": 5474,
+   "since": "2026-12-26"
   },
   "clubmed-sun/cancun/easter-2/2027-04-03": {
    "price": 4044,
@@ -323,12 +323,12 @@
    "since": "2026-12-25"
   },
   "clubmed-sun/da-balaia/easter-1/2027-03-27": {
-   "price": 3698,
-   "since": "2026-12-02"
+   "price": 3152,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/easter-1/2027-03-27": {
-   "price": 5624,
-   "since": "2026-12-05"
+   "price": 5068,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmyre-atlantique/easter-1/2027-03-27": {
    "price": 4710,
@@ -347,16 +347,16 @@
    "since": "2026-10-21"
   },
   "clubmed-sun/la-plantation-d-albion/easter-1/2027-03-27": {
-   "price": 5448,
-   "since": "2026-12-02"
+   "price": 4640,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-1/2027-03-27": {
    "price": 4516,
    "since": "2026-12-23"
   },
   "clubmed-sun/seychelles/easter-1/2027-03-27": {
-   "price": 7248,
-   "since": "2026-12-02"
+   "price": 6170,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/easter-1/2027-03-27": {
    "price": 5942,
@@ -375,8 +375,8 @@
    "since": "2026-12-24"
   },
   "clubmed-sun/gregolimano/may-half-term/2027-05-29": {
-   "price": 4314,
-   "since": "2026-10-17"
+   "price": 3636,
+   "since": "2026-12-26"
   },
   "clubmed-sun/gregolimano/summer-1/2027-07-24": {
    "price": 6574,
@@ -395,40 +395,40 @@
    "since": "2026-12-08"
   },
   "clubmed-sun/gregolimano/summer-5/2027-08-21": {
-   "price": 6746,
-   "since": "2026-10-17"
+   "price": 6008,
+   "since": "2026-12-26"
   },
   "clubmed-sun/magna-marbella/may-half-term/2027-05-29": {
-   "price": 5742,
-   "since": "2026-12-02"
+   "price": 4890,
+   "since": "2026-12-26"
   },
   "clubmed-sun/magna-marbella/summer-1/2027-07-24": {
-   "price": 6986,
-   "since": "2026-12-02"
+   "price": 5948,
+   "since": "2026-12-26"
   },
   "clubmed-sun/magna-marbella/summer-2/2027-07-31": {
-   "price": 7266,
-   "since": "2026-12-02"
+   "price": 6186,
+   "since": "2026-12-26"
   },
   "clubmed-sun/magna-marbella/summer-3/2027-08-07": {
-   "price": 7266,
-   "since": "2026-12-02"
+   "price": 6186,
+   "since": "2026-12-26"
   },
   "clubmed-sun/magna-marbella/summer-4/2027-08-14": {
-   "price": 7020,
-   "since": "2026-12-02"
+   "price": 5976,
+   "since": "2026-12-26"
   },
   "clubmed-sun/magna-marbella/summer-5/2027-08-21": {
-   "price": 6964,
-   "since": "2026-12-02"
+   "price": 5928,
+   "since": "2026-12-26"
   },
   "clubmed-sun/da-balaia/may-half-term/2027-05-29": {
-   "price": 4452,
-   "since": "2026-11-17"
+   "price": 3792,
+   "since": "2026-12-26"
   },
   "clubmed-sun/da-balaia/summer-1/2027-07-24": {
-   "price": 6510,
-   "since": "2026-12-02"
+   "price": 5866,
+   "since": "2026-12-26"
   },
   "clubmed-sun/da-balaia/summer-2/2027-07-31": {
    "price": 7148,
@@ -447,28 +447,28 @@
    "since": "2026-12-03"
   },
   "clubmed-sun/la-caravelle/may-half-term/2027-05-29": {
-   "price": 4488,
-   "since": "2026-12-02"
+   "price": 3824,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/summer-1/2027-07-24": {
-   "price": 5604,
-   "since": "2026-12-02"
+   "price": 4772,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/summer-2/2027-07-31": {
-   "price": 5844,
-   "since": "2026-12-02"
+   "price": 4976,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/summer-3/2027-08-07": {
-   "price": 5844,
-   "since": "2026-12-02"
+   "price": 4976,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/summer-4/2027-08-14": {
-   "price": 5124,
-   "since": "2026-12-02"
+   "price": 4364,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-caravelle/summer-5/2027-08-21": {
-   "price": 5124,
-   "since": "2026-12-02"
+   "price": 4364,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmyre-atlantique/may-half-term/2027-05-29": {
    "price": 2804,
@@ -495,28 +495,28 @@
    "since": "2026-10-17"
   },
   "clubmed-sun/la-palmeraie-marrakech/may-half-term/2027-05-29": {
-   "price": 4036,
-   "since": "2026-10-17"
+   "price": 3576,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmeraie-marrakech/summer-1/2027-07-24": {
-   "price": 6684,
-   "since": "2026-11-02"
+   "price": 5624,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmeraie-marrakech/summer-2/2027-07-31": {
-   "price": 7026,
-   "since": "2026-10-17"
+   "price": 6258,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmeraie-marrakech/summer-3/2027-08-07": {
-   "price": 7278,
-   "since": "2026-11-02"
+   "price": 6480,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmeraie-marrakech/summer-4/2027-08-14": {
-   "price": 7018,
-   "since": "2026-11-18"
+   "price": 6322,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-palmeraie-marrakech/summer-5/2027-08-21": {
-   "price": 6588,
-   "since": "2026-11-02"
+   "price": 5868,
+   "since": "2026-12-26"
   },
   "clubmed-sun/kani/may-half-term/2027-05-29": {
    "price": 3888,
@@ -543,12 +543,12 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/cefalu/may-half-term/2027-05-29": {
-   "price": 6044,
-   "since": "2026-10-17"
+   "price": 5088,
+   "since": "2026-12-26"
   },
   "clubmed-sun/cefalu/summer-1/2027-07-24": {
-   "price": 7648,
-   "since": "2026-10-17"
+   "price": 7074,
+   "since": "2026-12-26"
   },
   "clubmed-sun/cefalu/summer-2/2027-07-31": {
    "price": 8032,
@@ -567,16 +567,16 @@
    "since": "2026-10-17"
   },
   "clubmed-sun/opio-en-provence/may-half-term/2027-05-29": {
-   "price": 4626,
-   "since": "2026-12-19"
+   "price": 4170,
+   "since": "2026-12-26"
   },
   "clubmed-sun/opio-en-provence/summer-1/2027-07-24": {
-   "price": 6544,
-   "since": "2026-10-17"
+   "price": 5508,
+   "since": "2026-12-26"
   },
   "clubmed-sun/opio-en-provence/summer-2/2027-07-31": {
-   "price": 7142,
-   "since": "2026-10-17"
+   "price": 6360,
+   "since": "2026-12-26"
   },
   "clubmed-sun/opio-en-provence/summer-3/2027-08-07": {
    "price": 7242,
@@ -587,32 +587,32 @@
    "since": "2026-10-17"
   },
   "clubmed-sun/opio-en-provence/summer-5/2027-08-21": {
-   "price": 6444,
-   "since": "2026-10-17"
+   "price": 5424,
+   "since": "2026-12-26"
   },
   "clubmed-sun/bodrum/may-half-term/2027-05-29": {
-   "price": 3690,
-   "since": "2026-10-17"
+   "price": 3110,
+   "since": "2026-12-26"
   },
   "clubmed-sun/bodrum/summer-1/2027-07-24": {
-   "price": 5288,
-   "since": "2026-10-17"
+   "price": 4454,
+   "since": "2026-12-26"
   },
   "clubmed-sun/bodrum/summer-2/2027-07-31": {
-   "price": 5744,
-   "since": "2026-10-17"
+   "price": 5118,
+   "since": "2026-12-26"
   },
   "clubmed-sun/bodrum/summer-3/2027-08-07": {
-   "price": 5624,
-   "since": "2026-10-17"
+   "price": 5010,
+   "since": "2026-12-26"
   },
   "clubmed-sun/bodrum/summer-4/2027-08-14": {
-   "price": 5332,
-   "since": "2026-10-17"
+   "price": 4750,
+   "since": "2026-12-26"
   },
   "clubmed-sun/bodrum/summer-5/2027-08-21": {
-   "price": 5070,
-   "since": "2026-10-17"
+   "price": 4518,
+   "since": "2026-12-26"
   },
   "clubmed-sun/djerba-la-douce/may-half-term/2027-05-29": {
    "price": 3176,
@@ -687,24 +687,24 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/la-plantation-d-albion/summer-1/2027-07-24": {
-   "price": 4824,
-   "since": "2026-10-17"
+   "price": 4064,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-plantation-d-albion/summer-2/2027-07-31": {
-   "price": 5076,
-   "since": "2026-10-17"
+   "price": 4274,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-plantation-d-albion/summer-3/2027-08-07": {
-   "price": 5076,
-   "since": "2026-10-17"
+   "price": 4274,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-plantation-d-albion/summer-4/2027-08-14": {
-   "price": 4824,
-   "since": "2026-10-17"
+   "price": 4064,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-plantation-d-albion/summer-5/2027-08-21": {
-   "price": 4824,
-   "since": "2026-10-17"
+   "price": 4064,
+   "since": "2026-12-26"
   },
   "clubmed-sun/la-pointe-aux-canonniers/may-half-term/2027-05-29": {
    "price": 3498,
@@ -731,52 +731,52 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/seychelles/may-half-term/2027-05-29": {
-   "price": 6990,
-   "since": "2026-12-02"
+   "price": 5952,
+   "since": "2026-12-26"
   },
   "clubmed-sun/seychelles/summer-1/2027-07-24": {
-   "price": 7396,
-   "since": "2026-12-02"
+   "price": 6664,
+   "since": "2026-12-26"
   },
   "clubmed-sun/seychelles/summer-2/2027-07-31": {
-   "price": 7762,
-   "since": "2026-12-02"
+   "price": 6606,
+   "since": "2026-12-26"
   },
   "clubmed-sun/seychelles/summer-3/2027-08-07": {
    "price": 7762,
    "since": "2026-12-02"
   },
   "clubmed-sun/seychelles/summer-4/2027-08-14": {
-   "price": 8532,
-   "since": "2026-12-03"
+   "price": 7260,
+   "since": "2026-12-26"
   },
   "clubmed-sun/seychelles/summer-5/2027-08-21": {
    "price": 6990,
    "since": "2026-12-02"
   },
   "clubmed-sun/punta-cana/may-half-term/2027-05-29": {
-   "price": 3546,
-   "since": "2026-10-17"
+   "price": 2990,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/summer-1/2027-07-24": {
-   "price": 4334,
-   "since": "2026-10-17"
+   "price": 3868,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/summer-2/2027-07-31": {
-   "price": 4506,
-   "since": "2026-10-17"
+   "price": 4020,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/summer-3/2027-08-07": {
-   "price": 4506,
-   "since": "2026-10-17"
+   "price": 4020,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/summer-4/2027-08-14": {
-   "price": 4506,
-   "since": "2026-10-17"
+   "price": 4020,
+   "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/summer-5/2027-08-21": {
-   "price": 3554,
-   "since": "2026-10-17"
+   "price": 2996,
+   "since": "2026-12-26"
   },
   "clubmed-sun/cancun/may-half-term/2027-05-29": {
    "price": 3724,
@@ -854,17 +854,9 @@
    "price": 7076,
    "since": "2026-12-24"
   },
-  "clubmed-ski/serre-chevalier/new-year/2026-12-26": {
-   "price": 10642,
-   "since": "2026-12-24"
-  },
   "clubmed-sun/punta-cana/easter-1/2027-03-28": {
    "price": 5994,
    "since": "2026-11-28"
-  },
-  "clubmed-ski/grand-massif/new-year/2026-12-26": {
-   "price": 16702,
-   "since": "2026-12-24"
   }
  },
  "lastAlert": {},

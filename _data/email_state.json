@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "baselines": {
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
-   "price": 12938,
-   "since": "2026-11-16"
+   "price": 13582,
+   "since": "2026-12-28"
   },
   "clubmed-ski/tignes-val-claret/easter-1/2027-03-28": {
    "price": 11952,
@@ -575,8 +575,8 @@
    "since": "2026-12-02"
   },
   "clubmed-sun/djerba-la-douce/summer-1/2027-07-24": {
-   "price": 3322,
-   "since": "2026-12-15"
+   "price": 3512,
+   "since": "2026-12-28"
   },
   "clubmed-sun/djerba-la-douce/summer-2/2027-07-31": {
    "price": 4782,

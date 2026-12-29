@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "baselines": {
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
    "price": 13582,
@@ -35,8 +35,8 @@
    "since": "2026-12-23"
   },
   "clubmed-ski/val-disere/easter-2/2027-04-04": {
-   "price": 9608,
-   "since": "2026-12-25"
+   "price": 9083,
+   "since": "2026-12-29"
   },
   "clubmed-ski/les-arcs/february-half-term/2027-02-14": {
    "price": 11600,
@@ -103,8 +103,8 @@
    "since": "2026-11-16"
   },
   "clubmed-ski/valmorel/easter-1/2027-03-28": {
-   "price": 6630,
-   "since": "2026-12-16"
+   "price": 7826,
+   "since": "2026-12-29"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
    "price": 7126,
@@ -307,8 +307,8 @@
    "since": "2026-12-26"
   },
   "clubmed-sun/la-pointe-aux-canonniers/easter-1/2027-03-27": {
-   "price": 3954,
-   "since": "2026-12-27"
+   "price": 4516,
+   "since": "2026-12-29"
   },
   "clubmed-sun/seychelles/easter-1/2027-03-27": {
    "price": 6170,

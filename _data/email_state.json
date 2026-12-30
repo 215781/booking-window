@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "baselines": {
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
    "price": 13582,
@@ -315,8 +315,8 @@
    "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/easter-1/2027-03-27": {
-   "price": 5942,
-   "since": "2026-12-21"
+   "price": 6594,
+   "since": "2026-12-30"
   },
   "clubmed-sun/cancun/easter-1/2027-03-27": {
    "price": 4560,

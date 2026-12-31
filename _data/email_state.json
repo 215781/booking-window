@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "baselines": {
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
    "price": 13582,
@@ -83,8 +83,8 @@
    "since": "2026-11-27"
   },
   "clubmed-ski/alpe-dhuez/easter-2/2027-04-04": {
-   "price": 6498,
-   "since": "2026-12-26"
+   "price": 7216,
+   "since": "2026-12-31"
   },
   "clubmed-ski/la-rosiere/february-half-term/2027-02-14": {
    "price": 11206,
@@ -103,8 +103,8 @@
    "since": "2026-11-16"
   },
   "clubmed-ski/valmorel/easter-1/2027-03-28": {
-   "price": 7826,
-   "since": "2026-12-29"
+   "price": 6630,
+   "since": "2026-12-31"
   },
   "clubmed-ski/grand-massif/easter-1/2027-03-27": {
    "price": 7126,
@@ -315,8 +315,8 @@
    "since": "2026-12-26"
   },
   "clubmed-sun/punta-cana/easter-1/2027-03-27": {
-   "price": 6594,
-   "since": "2026-12-30"
+   "price": 5942,
+   "since": "2026-12-31"
   },
   "clubmed-sun/cancun/easter-1/2027-03-27": {
    "price": 4560,

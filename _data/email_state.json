@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "baselines": {
   "clubmed-ski/tignes-val-claret/february-half-term/2027-02-14": {
    "price": 13582,
@@ -111,8 +111,8 @@
    "since": "2026-12-26"
   },
   "clubmed-ski/serre-chevalier/february-half-term/2027-02-14": {
-   "price": 12508,
-   "since": "2026-12-23"
+   "price": 10356,
+   "since": "2027-01-01"
   },
   "clubmed-ski/serre-chevalier/easter-1/2027-03-27": {
    "price": 8736,
